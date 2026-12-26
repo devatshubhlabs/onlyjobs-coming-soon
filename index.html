@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OnlyJobs | Coming soon</title>
+<meta name="description" content="OnlyJobs is an Australian job search and application assistant, currently in private beta.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="icon" type="image/webp" href="icon.webp">
+<meta property="og:title" content="OnlyJobs | Coming soon">
+<meta property="og:description" content="An Australian job search and application assistant, currently in private beta.">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  html {
+    min-height: 100%;
+    background:
+      radial-gradient(1100px 700px at 88% 12%, rgba(64, 196, 255, .28), transparent 60%),
+      radial-gradient(900px 600px at 105% 95%, rgba(0, 102, 255, .55), transparent 65%),
+      linear-gradient(120deg, #071a5c 0%, #0a2a8f 42%, #0b4fe0 100%);
+    background-color: #0a2a8f;
+  }
+  body {
+    margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+    font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    color: #fff; line-height: 1.55; overflow-x: hidden; position: relative;
+  }
+  .rings { position: absolute; overflow: hidden; inset: 0; pointer-events: none; z-index: 0; }
+  .rings::before, .rings::after {
+    content: ""; position: absolute; border-radius: 50%;
+    border: 1px solid rgba(160, 215, 255, .16);
+  }
+  .rings::before { width: 1100px; height: 1100px; right: -380px; top: -420px; }
+  .rings::after  { width: 1500px; height: 1500px; left: 30%; top: 55%; }
+  .wrap { position: relative; z-index: 1; width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+  header.wrap { padding-top: 32px; }
+  .logo { display: inline-block; background: #fefefe; border-radius: 14px; padding: 8px 16px; box-shadow: 0 10px 30px rgba(3, 12, 50, .35); }
+  .logo img { display: block; height: 62px; width: auto; }
+  main.wrap { flex: 1; display: flex; flex-direction: column; justify-content: center; padding-top: 56px; padding-bottom: 56px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 10px; margin: 0 0 22px;
+    font-size: 13px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #8fe3ff;
+  }
+  .eyebrow::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #29c7ff; box-shadow: 0 0 0 5px rgba(41, 199, 255, .22); }
+  h1 { margin: 0 0 26px; font-size: clamp(44px, 8.4vw, 96px); line-height: .98; letter-spacing: -.035em; font-weight: 800; }
+  h1 span { display: block; color: #5fe0ff; }
+  .lead { margin: 0 0 14px; max-width: 660px; font-size: clamp(18px, 2.1vw, 22px); color: #e6efff; }
+  .status { margin: 0 0 40px; max-width: 660px; font-size: 17px; color: #c3d6ff; }
+  .status strong { color: #fff; }
+  .points { list-style: none; margin: 0 0 44px; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 12px; }
+  .points li {
+    padding: 9px 16px; border-radius: 999px; font-size: 14.5px; font-weight: 600; color: #eaf4ff;
+    background: rgba(5, 18, 70, .45); border: 1px solid rgba(150, 205, 255, .28);
+  }
+  .points li::before { content: "\2713"; margin-right: 8px; color: #57e3a6; font-weight: 800; }
+  .contacts { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; max-width: 720px; }
+  .card { background: #fff; color: #0b1b4d; border-radius: 16px; padding: 20px 22px; box-shadow: 0 18px 44px rgba(3, 12, 50, .35); }
+  .card h2 { margin: 0 0 4px; font-size: 12.5px; letter-spacing: .14em; text-transform: uppercase; color: #5a6a94; font-weight: 700; }
+  .card a { font-size: 19px; font-weight: 700; color: #0b4fe0; text-decoration: none; word-break: break-word; }
+  .card a:hover, .card a:focus-visible { text-decoration: underline; }
+  .card p { margin: 6px 0 0; font-size: 14.5px; color: #44527a; }
+  footer.wrap { padding-top: 22px; padding-bottom: 30px; font-size: 14px; color: #b9ccfb; border-top: 1px solid rgba(170, 205, 255, .18); }
+  @media (max-width: 520px) {
+    .wrap { padding: 0 20px; }
+    .logo img { height: 48px; }
+    main.wrap { padding-top: 40px; padding-bottom: 40px; }
+  }
+</style>
+</head>
+<body>
+<div class="rings" aria-hidden="true"></div>
+
+<header class="wrap">
+  <span class="logo"><img src="logo.webp" width="330" height="110" alt="OnlyJobs"></span>
+</header>
+
+<main class="wrap">
+  <p class="eyebrow">Coming soon &middot; Private beta</p>
+  <h1>Less searching. <span>Better matching.</span></h1>
+  <p class="lead">OnlyJobs is an Australian job search and application assistant. Find roles, see how your experience lines up, and prepare a resume draft for each opportunity, all in one workspace.</p>
+  <p class="status"><strong>We are in private beta.</strong> OnlyJobs is being tested with a small invited group before it opens to everyone.</p>
+
+  <ul class="points">
+    <li>You review every AI suggestion</li>
+    <li>No application is sent automatically</li>
+    <li>Built in Sydney, Australia</li>
+  </ul>
+
+  <section class="contacts" aria-label="Contact">
+    <div class="card">
+      <h2>General enquiries</h2>
+      <a href="mailto:info@onlyjobs.au">info@onlyjobs.au</a>
+      <p>Questions and partnerships.</p>
+    </div>
+    <div class="card">
+      <h2>Security</h2>
+      <a href="mailto:security@onlyjobs.au">security@onlyjobs.au</a>
+      <p>Report a security concern.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  &copy; 2026 Shubh Labs Pty Ltd, Sydney, Australia. OnlyJobs is a product of Shubh Labs Pty Ltd.
+</footer>
+</body>
+</html>
